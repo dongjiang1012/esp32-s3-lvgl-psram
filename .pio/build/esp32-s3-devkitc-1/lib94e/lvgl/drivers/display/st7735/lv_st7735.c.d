@@ -1,0 +1,31 @@
+.pio/build/esp32-s3-devkitc-1/lib94e/lvgl/drivers/display/st7735/lv_st7735.c.o: \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/display/st7735/lv_st7735.c \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/display/st7735/lv_st7735.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/display/st7735/../lcd/lv_lcd_generic_mipi.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/display/st7735/../lcd/../../../display/lv_display.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_types.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\lv_conf_internal.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\lv_conf_kconfig.h \
+ C:/Users/16013/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/qio_opi/include/sdkconfig.h \
+ C:/Users/16013/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/esp_common/include/esp_attr.h \
+ include/lv_conf.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_timer.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\tick\lv_tick.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\lv_conf_internal.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_types.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_types.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_ll.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_event.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_array.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_color.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_assert.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_log.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\stdlib\lv_mem.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\lv_conf_internal.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\stdlib\lv_string.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_types.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_math.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_palette.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_color.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_color_op.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_area.h

@@ -1,0 +1,31 @@
+.pio/build/esp32-s3-devkitc-1/lib94e/lvgl/drivers/glfw/lv_opengles_driver.c.o: \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/lv_opengles_driver.c \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/lv_display.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_types.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../lv_conf_internal.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../lv_conf_kconfig.h \
+ C:/Users/16013/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/qio_opi/include/sdkconfig.h \
+ C:/Users/16013/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/esp_common/include/esp_attr.h \
+ include/lv_conf.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_timer.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../tick/lv_tick.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../tick/../lv_conf_internal.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../tick/../misc/lv_types.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_types.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_ll.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_event.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_array.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_color.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_assert.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_log.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../stdlib/lv_mem.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\lv_conf_internal.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/../stdlib/lv_string.h \
+ c:\users\16013\desktop\l5.5_lvgl_enable_psram\.pio\libdeps\esp32-s3-devkitc-1\lvgl\src\misc\lv_types.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_math.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_palette.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_color.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_color_op.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../display/../misc/lv_area.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../misc/lv_area_private.h \
+ .pio/libdeps/esp32-s3-devkitc-1/lvgl/src/drivers/glfw/../../misc/lv_area.h
